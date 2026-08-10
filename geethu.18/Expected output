@@ -1,0 +1,33 @@
+================================================
+       HARDWARE RANDOM NUMBER GENERATOR
+                 TESTBENCH
+================================================
+
+-----------------------------------------------
+RESET TEST
+-----------------------------------------------
+RESET TEST : PASS
+
+-----------------------------------------------
+RANDOM NUMBER GENERATION
+-----------------------------------------------
+Random Sample 1 = XX
+Random Sample 2 = XX
+Random Sample 3 = XX
+Random Sample 4 = XX
+Random Sample 5 = XX
+Random Sample 6 = XX
+Random Sample 7 = XX
+Random Sample 8 = XX
+Random Sample 9 = XX
+Random Sample 10 = XX
+
+-----------------------------------------------
+ENABLE/DISABLE TEST
+-----------------------------------------------
+DISABLE TEST : PASS
+
+================================================
+       HRNG SIMULATION COMPLETED
+       10 RANDOM SAMPLES GENERATED
+================================================
